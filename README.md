@@ -1,4 +1,5 @@
 # Supply-Chain-Performance
+
 What have I done
 1. To ensure accurate performance analysis, approximately 180K order-item records were gathered and cleaned.
 2. Created and constructed a Power BI dashboard to monitor sales, lead time, and delivery status—three important supply chain KPIs.
